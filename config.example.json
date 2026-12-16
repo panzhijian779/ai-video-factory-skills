@@ -1,0 +1,7 @@
+{
+  "AI_VIDEO_STUDIO_ROOT": "E:\\AI_Video_Factory\\Hub",
+  "AI_VIDEO_FINAL_DIR": "E:\\AI_Video_Factory\\Final_Outputs",
+  "INDEXTTS_ROOT": "E:\\AI_Tools\\IndexTTS-2.5",
+  "INDEXTTS_PYTHON": "C:\\AI_Runtime\\IndexTTS-2.5\\venv\\Scripts\\python.exe",
+  "FACTORY_MAX_JIMENG_SLOTS": "2"
+}

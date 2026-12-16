@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+*.mp4
+*.mov
+*.wav
+*.tmp
+.locks/
+.env
+config.local.json

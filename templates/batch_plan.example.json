@@ -1,0 +1,28 @@
+{
+  "batch_id": "demo_batch_01",
+  "total_credit_budget": 1050,
+  "min_remaining_balance": 2000,
+  "max_jimeng_slots": 2,
+  "model": "pro",
+  "tasks": [
+    {
+      "product_name": "DemoBrand活力复合维生素B族示例",
+      "brief_file": "/path/to/product_a_brief.pptx",
+      "audience": "熬夜职场打工人",
+      "credit_cap": 350,
+      "notes": "突出日常补给与高性价比囤货"
+    },
+    {
+      "product_name": "DemoBrand轻奢亮采复合营养片示例",
+      "brief_file": "/path/to/product_b_brief.md",
+      "audience": "熟龄轻奢保养",
+      "credit_cap": 350
+    },
+    {
+      "product_name": "DemoBrand日常顺畅益生菌示例",
+      "brief_file": "/path/to/product_c_brief.txt",
+      "audience": "青年重口饮食",
+      "credit_cap": 350
+    }
+  ]
+}
